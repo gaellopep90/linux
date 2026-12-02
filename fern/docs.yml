@@ -1,0 +1,62 @@
+instances:
+- url: linexorg.docs.buildwithfern.com
+title: linex.org | Documentation
+layout:
+  searchbar-placement: header
+  page-width: full
+  tabs-placement: header
+navigation:
+- tab: docs
+  layout:
+  - page: Welcome
+    path: docs/pages/welcome.mdx
+  - section: Introduction
+    slug: introduction
+    contents:
+    - page: Overview
+      path: ./pages/introduction/overview.mdx
+      slug: overview
+- tab: changelog
+  layout:
+  - changelog: docs/changelog
+    title: Changelog
+    slug: changelog
+colors:
+  accent-primary:
+    light: '#008700'
+    dark: '#ED0D0D'
+  background:
+    light: '#FFFFFF'
+    dark: '#000000'
+  border:
+    light: '#E5E7EB'
+    dark: '#FFFFFF'
+theme:
+  page-actions: toolbar
+  footer-nav: minimal
+  tabs:
+    style: bubble
+    alignment: center
+    placement: header
+logo:
+  dark: docs/assets/logo-dark.svg
+  light: docs/assets/logo.svg
+  height: 20
+favicon: docs/assets/favicon.svg
+css:
+- styles.css
+- docs/assets/onboarding-theme.css
+js: custom.js
+typography:
+  headingsFont:
+    name: Space Grotesk
+  bodyFont:
+    name: Outfit
+ai-search: {}
+tabs:
+  docs:
+    display-name: Guides
+    skip-slug: true
+  changelog:
+    display-name: Changelog
+    skip-slug: true
